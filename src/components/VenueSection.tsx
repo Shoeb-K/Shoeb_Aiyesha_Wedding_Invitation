@@ -2,14 +2,16 @@
 
 import React, { useState } from "react";
 import { weddingData } from "@/data/wedding";
+import { copyToClipboard } from "@/lib/clipboard";
 import { OrnamentalDivider } from "./OrnamentalDivider";
 import { MapPin, Navigation, Copy, Check, ExternalLink, Info } from "lucide-react";
 
 export function VenueSection() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
-  const handleCopy = (id: string, text: string) => {
-    navigator.clipboard.writeText(text);
+  const handleCopy = async (id: string, text: string) => {
+    const ok = await copyToClipboard(text);
+    if (!ok) return;
     setCopiedId(id);
     setTimeout(() => setCopiedId(null), 2500);
   };
@@ -26,7 +28,7 @@ export function VenueSection() {
             Venues &amp; Directions
           </h2>
           <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F]">
-            Easily locate both ceremonial venues in Ballari, Karnataka. Click below to open directions in Google Maps.
+            Easily locate both ceremonial venues. Click below to open directions in Google Maps.
           </p>
           <OrnamentalDivider variant="gold" symbol="floral" className="mt-4" />
         </div>
@@ -34,7 +36,15 @@ export function VenueSection() {
         {/* Venues Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {weddingData.events.map((event) => {
-            const fullAddress = `${event.venue}, ${event.address}, ${event.city}, ${event.state}, India`;
+            const locationParts = [event.city, event.state, event.country]
+              .filter(Boolean)
+              .join(", ");
+            const addressParts = [event.address, locationParts]
+              .filter(Boolean)
+              .join(", ");
+            const fullAddress = addressParts
+              ? `${event.venue}, ${addressParts}`
+              : event.venue;
             const isNikah = event.id === "nikah";
 
             return (
@@ -69,11 +79,17 @@ export function VenueSection() {
                         <p className="font-display text-base sm:text-lg font-bold text-[#243A2D] mt-0.5">
                           {event.venue}
                         </p>
-                        <p className="font-serif text-sm text-[#5E5A4F] mt-1 leading-relaxed">
-                          {event.address}
-                          <br />
-                          {event.city}, {event.state}, {event.country}
-                        </p>
+                        {(event.address || locationParts) && (
+                          <p className="font-serif text-sm text-[#5E5A4F] mt-1 leading-relaxed">
+                            {event.address && (
+                              <>
+                                {event.address}
+                                <br />
+                              </>
+                            )}
+                            {locationParts}
+                          </p>
+                        )}
                       </div>
                     </div>
 
@@ -127,3 +143,4 @@ export function VenueSection() {
     </section>
   );
 }
+

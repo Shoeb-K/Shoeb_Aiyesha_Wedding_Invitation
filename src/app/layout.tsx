@@ -45,30 +45,30 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://ameenuddin-weds-madeeha.wedding"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://shoeb-weds-ayesha.wedding"
   ),
-  title: "Madeeha Nikhat & Mohammed Ameenuddin Ashrafi — Wedding Invitation",
+  title: "Shoeb Khan & Ayesha — Wedding Invitation",
   description:
-    "A wedding invitation for the Mehfil-e-Nikah on 18 October 2026 and Dawat-e-Valima on 19 October 2026 in Ballari, Karnataka.",
+    "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
   openGraph: {
-    title: "Madeeha Nikhat & Mohammed Ameenuddin Ashrafi — Wedding Invitation",
+    title: "Shoeb Khan & Ayesha — Wedding Invitation",
     description:
-      "A wedding invitation for the Mehfil-e-Nikah on 18 October 2026 and Dawat-e-Valima on 19 October 2026 in Ballari, Karnataka.",
+      "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
     images: [
       {
         url: "/images/wedding-artwork.png",
         width: 1200,
         height: 800,
-        alt: "Wedding Invitation - Madeeha Nikhat & Mohammed Ameenuddin Ashrafi",
+        alt: "Wedding Invitation - Shoeb Khan & Ayesha",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Madeeha Nikhat & Mohammed Ameenuddin Ashrafi — Wedding Invitation",
+    title: "Shoeb Khan & Ayesha — Wedding Invitation",
     description:
-      "Mehfil-e-Nikah: 18 October 2026 | Dawat-e-Valima: 19 October 2026 | Ballari, Karnataka",
+      "Mehfil-e-Nikah: 30 January 2027 | Dawat-e-Valima: 31 January 2027",
     images: ["/images/wedding-artwork.png"],
   },
   icons: {

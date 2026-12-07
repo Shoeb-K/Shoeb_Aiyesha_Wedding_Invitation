@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { weddingData } from "@/data/wedding";
+import { copyToClipboard } from "@/lib/clipboard";
 import { OrnamentalDivider } from "./OrnamentalDivider";
 import {
   Share2,
@@ -52,9 +53,10 @@ export function ShareInvitation({
     }
   };
 
-  const handleCopyLink = () => {
+  const handleCopyLink = async () => {
     const textToCopy = currentUrl ? `${shareText}\n\n${currentUrl}` : shareText;
-    navigator.clipboard.writeText(textToCopy);
+    const ok = await copyToClipboard(textToCopy);
+    if (!ok) return;
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -82,7 +84,8 @@ export function ShareInvitation({
       </h2>
 
       <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F] max-w-lg mx-auto mb-6">
-        Share this auspicious wedding invitation with beloved family, relatives, and friends via WhatsApp or messaging.
+        Share this auspicious wedding invitation with beloved family, relatives,
+        and friends via WhatsApp or messaging.
       </p>
 
       <OrnamentalDivider variant="gold" symbol="diamond" className="my-4" />
@@ -162,7 +165,10 @@ export function ShareInvitation({
   return (
     <>
       {/* On-Page Section */}
-      <section id="share" className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative">
+      <section
+        id="share"
+        className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative"
+      >
         <div className="max-w-5xl mx-auto">{shareCardContent}</div>
       </section>
 

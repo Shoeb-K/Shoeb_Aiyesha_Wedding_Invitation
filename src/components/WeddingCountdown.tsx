@@ -80,7 +80,7 @@ export function WeddingCountdown() {
         </h2>
 
         <p className="font-serif italic text-sm sm:text-base text-[#9DA78B] max-w-lg mx-auto mb-6">
-          Mehfil-e-Nikah commences on Sunday, 18 October 2026 at 12:30 PM IST
+          Mehfil-e-Nikah commences on Saturday, 30 January 2027 at 7:00 PM IST
         </p>
 
         <OrnamentalDivider variant="gold" symbol="star" className="my-4" />
@@ -126,7 +126,7 @@ export function WeddingCountdown() {
         )}
 
         <p className="font-serif text-xs text-[#9DA78B] tracking-wider uppercase mt-4">
-          Timezone: Indian Standard Time (IST) · Ballari, Karnataka
+          Timezone: Indian Standard Time (IST)
         </p>
       </div>
     </section>

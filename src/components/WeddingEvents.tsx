@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { weddingData } from "@/data/wedding";
+import { copyToClipboard } from "@/lib/clipboard";
 import { OrnamentalDivider } from "./OrnamentalDivider";
 import {
   Calendar,
@@ -17,30 +18,35 @@ import {
 export function WeddingEvents() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
-  const handleCopyAddress = (id: string, text: string) => {
-    navigator.clipboard.writeText(text);
+  const handleCopyAddress = async (id: string, text: string) => {
+    const ok = await copyToClipboard(text);
+    if (!ok) return;
     setCopiedId(id);
     setTimeout(() => setCopiedId(null), 2500);
   };
 
+  const formatAddressParts = (event: (typeof weddingData.events)[0]) =>
+    [event.address, event.city, event.state, event.country].filter(Boolean).join(", ");
+
   const createGoogleCalendarLink = (event: (typeof weddingData.events)[0]) => {
-    // Nikah: 2026-10-18T12:30:00+05:30 -> UTC: 20261018T070000Z
-    // Valima: 2026-10-19T13:30:00+05:30 -> UTC: 20261019T080000Z
+    // Nikah: 2027-01-30T19:00:00+05:30 -> UTC: 20270130T133000Z
+    // Valima: 2027-01-31T19:00:00+05:30 -> UTC: 20270131T133000Z
     const dates =
       event.id === "nikah"
-        ? "20261018T070000Z/20261018T110000Z"
-        : "20261019T080000Z/20261019T120000Z";
+        ? "20270130T133000Z/20270130T173000Z"
+        : "20270131T133000Z/20270131T173000Z";
 
+    const addressLine = formatAddressParts(event);
     const title = encodeURIComponent(
-      `${event.name} — Madeeha Nikhat & Mohammed Ameenuddin Ashrafi`
+      `${event.name} — ${weddingData.groom.fullName} & ${weddingData.bride.fullName}`
     );
     const details = encodeURIComponent(
       `${event.name}\nDate: ${event.date}\nTime: ${event.time}\n${
         event.lunchDetail ? event.lunchDetail + "\n" : ""
-      }Venue: ${event.venue}, ${event.address}, ${event.city}, ${event.state}`
+      }Venue: ${event.venue}${addressLine ? `, ${addressLine}` : ""}`
     );
     const location = encodeURIComponent(
-      `${event.venue}, ${event.address}, ${event.city}, ${event.state}, India`
+      `${event.venue}${addressLine ? `, ${addressLine}` : ""}`
     );
 
     return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
@@ -67,7 +73,8 @@ export function WeddingEvents() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {weddingData.events.map((event, index) => {
             const isNikah = event.id === "nikah";
-            const fullAddress = `${event.venue}, ${event.address}, ${event.city}, ${event.state}, India`;
+            const addressParts = formatAddressParts(event);
+            const fullAddress = addressParts ? `${event.venue}, ${addressParts}` : event.venue;
 
             return (
               <div
@@ -153,9 +160,11 @@ export function WeddingEvents() {
                       <p className="font-display text-lg sm:text-xl font-bold text-[#243A2D]">
                         {event.venue}
                       </p>
-                      <p className="font-serif text-sm text-[#5E5A4F] mt-1 leading-snug">
-                        {event.address}, {event.city}, {event.state}, {event.country}
-                      </p>
+                      {addressParts && (
+                        <p className="font-serif text-sm text-[#5E5A4F] mt-1 leading-snug">
+                          {addressParts}
+                        </p>
+                      )}
                     </div>
                   </div>
 
