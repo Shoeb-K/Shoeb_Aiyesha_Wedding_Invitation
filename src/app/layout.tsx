@@ -60,14 +60,14 @@ const ogImageUrl = `${siteUrl}/images/og-thumbnail.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Shoeb Khan & Aiyesha — Wedding Invitation",
+  title: "Shoeb & Aiyesha — Wedding Invitation",
   description:
     "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
   openGraph: {
     url: siteUrl,
     siteName: "Shoeb & Aiyesha Wedding Invitation",
     locale: "en_IN",
-    title: "Shoeb Khan & Aiyesha — Wedding Invitation",
+    title: "Shoeb & Aiyesha — Wedding Invitation",
     description:
       "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
     images: [
@@ -77,14 +77,14 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "Wedding Invitation - Shoeb Khan & Aiyesha",
+        alt: "Wedding Invitation - Shoeb & Aiyesha",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shoeb Khan & Aiyesha — Wedding Invitation",
+    title: "Shoeb & Aiyesha — Wedding Invitation",
     description:
       "Mehfil-e-Nikah: 30 January 2027 | Dawat-e-Valima: 31 January 2027",
     images: [ogImageUrl],

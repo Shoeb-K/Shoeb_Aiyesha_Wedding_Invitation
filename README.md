@@ -65,16 +65,16 @@ The invitation includes two celebrations: **Mehfil-e-Nikah** and **Dawat-e-Walim
 
 **Respected Paternal Uncles:**
 
-- Tauheed Khan
 - Kurshid Qasmi
 - Tabraiz Khan
+- Tauheed Khan
 
 **Loving Brothers:**
 
 - Wasim Khan
 - Imran Khan
-- Asif Khan
 - Aamir Khan
+- Asif Khan
 
 **Invitation:** Cordially extended by Shamsheer Khan & Family.
 
