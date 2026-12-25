@@ -24,10 +24,14 @@ export function ClosingSection({ onReplayIntro }: ClosingSectionProps) {
 
       <div className="relative z-10 max-w-3xl mx-auto flex flex-col items-center">
         {/* Monogram Medallion */}
-        <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full border border-[#B58B35] bg-[#243A2D] flex items-center justify-center p-2 mb-6 glow-gold">
-          <span className="font-display text-[#E5C365] text-lg sm:text-xl font-bold tracking-widest">
-            {weddingData.monogram}
-          </span>
+        <div className="w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-full border border-[#B58B35] bg-[#243A2D] flex items-center justify-center p-1.5 mb-6 glow-gold">
+          <div className="w-full h-full rounded-full border border-[#B58B35]/40 flex items-center justify-center">
+            <span className="font-display text-[#E5C365] text-sm sm:text-base font-bold leading-none whitespace-nowrap inline-flex items-center justify-center gap-1 tracking-normal">
+              <span>S</span>
+              <span className="font-script text-lg sm:text-xl font-normal leading-none">&amp;</span>
+              <span>A</span>
+            </span>
+          </div>
         </div>
 
         {/* Closing Title */}

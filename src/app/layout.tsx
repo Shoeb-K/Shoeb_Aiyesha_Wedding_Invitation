@@ -43,33 +43,51 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+function getSiteUrl(): string {
+  const configured =
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "") ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "") ||
+    "https://shoeb-weds-aiyesha.wedding";
+
+  return configured.replace(/\/+$/, "");
+}
+
+const siteUrl = getSiteUrl();
+const ogImageUrl = `${siteUrl}/images/og-thumbnail.jpg`;
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://shoeb-weds-ayesha.wedding"
-  ),
-  title: "Shoeb Khan & Ayesha — Wedding Invitation",
+  metadataBase: new URL(siteUrl),
+  title: "Shoeb Khan & Aiyesha — Wedding Invitation",
   description:
     "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
   openGraph: {
-    title: "Shoeb Khan & Ayesha — Wedding Invitation",
+    url: siteUrl,
+    siteName: "Shoeb & Aiyesha Wedding Invitation",
+    locale: "en_IN",
+    title: "Shoeb Khan & Aiyesha — Wedding Invitation",
     description:
       "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
     images: [
       {
-        url: "/images/wedding-artwork.png",
+        url: ogImageUrl,
+        ...(siteUrl.startsWith("https://") ? { secureUrl: ogImageUrl } : {}),
         width: 1200,
-        height: 800,
-        alt: "Wedding Invitation - Shoeb Khan & Ayesha",
+        height: 630,
+        type: "image/jpeg",
+        alt: "Wedding Invitation - Shoeb Khan & Aiyesha",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shoeb Khan & Ayesha — Wedding Invitation",
+    title: "Shoeb Khan & Aiyesha — Wedding Invitation",
     description:
       "Mehfil-e-Nikah: 30 January 2027 | Dawat-e-Valima: 31 January 2027",
-    images: ["/images/wedding-artwork.png"],
+    images: [ogImageUrl],
   },
   icons: {
     icon: "/favicon.ico",

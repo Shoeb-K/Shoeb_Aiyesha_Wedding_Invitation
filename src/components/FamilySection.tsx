@@ -84,7 +84,7 @@ export function FamilySection() {
                 )} */}
 
                 {/* Father's Brothers */}
-                {groom.fatherInfo?.length > 0 && (
+                {Array.isArray(groom.fatherInfo) && groom.fatherInfo.length > 0 && (
                   <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
                     <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
                       Respected Chacha & Taya Jan
@@ -99,7 +99,7 @@ export function FamilySection() {
                 )}
 
                 {/* Groom's Brothers */}
-                {groom.brothers?.length > 0 && (
+                {groom.brothers && groom.brothers.length > 0 && (
                   <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
                     <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
                       Brothers of the Groom
@@ -164,7 +164,7 @@ export function FamilySection() {
                   </div>
                 )}
 
-                {bride.fatherInfo && (
+                {typeof bride.fatherInfo === "string" && bride.fatherInfo && (
                   <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
                     <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
                       Daughter of

@@ -22,7 +22,8 @@ export interface FamilySide {
   candidateName: string;
   qualifications: string;
   relationshipTitle: string;
-  fatherInfo: string;
+  fatherInfo: string | string[];
+  brothers?: string[];
   additionalInfo: string;
   issuedBy?: string;
 }
@@ -90,9 +91,9 @@ export const weddingData: WeddingData = {
   bismillahEnglish:
     "In the name of Allah, the Most Beneficent, the Most Merciful",
   bride: {
-    fullName: "Ayesha Siddiqua",
+    fullName: "Aiyesha",
     qualifications: "",
-    shortName: "Ayesha Siddiqua",
+    shortName: "Aiyesha",
   },
   groom: {
     fullName: "Shoeb",
@@ -107,9 +108,9 @@ export const weddingData: WeddingData = {
   mainInvitationMessage: {
     heading: "Wedding Invitation",
     invitationBy: "Mr. Shamsheer Khan & Family",
-    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb with Ayesha Siddiqua.",
+    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb with Aiyesha.",
     eventInvite:
-      "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Valima.",
+      "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Walima.",
   },
 
   events: [
@@ -132,7 +133,7 @@ export const weddingData: WeddingData = {
       badge: "Nikah Ceremony",
     },
     {
-      id: "valima",
+      id: "Walima",
       name: "Dawat-e-walima",
       subTitle: "The Joyful Reception",
       date: "Sunday, 31 January 2027",
@@ -153,10 +154,10 @@ export const weddingData: WeddingData = {
     bride: {
       side: "bride",
       title: "Bride's Family",
-      candidateName: "Ayesha Siddiqua",
+      candidateName: "Aiyesha",
       qualifications: "",
       relationshipTitle: "",
-      fatherInfo: "Haji Shamsul haque Choudhary",
+      fatherInfo: "Haji Shamshul haque Choudhary",
       additionalInfo: "",
     },
     groom: {
@@ -165,8 +166,8 @@ export const weddingData: WeddingData = {
       candidateName: "Shoeb",
       qualifications: "",
       relationshipTitle: "Son of Shamsheer Khan",
-      fatherInfo: ["Khurshid Qasmi", "Tauheed Khan", "Tabraiz Khan"],
-      brothers: ["Wasim Khan", "Imran Khan", "Asif Khan"],
+      fatherInfo: ["Khurshid Qasmi", "Tabraiz Khan", "Tauheed Khan"],
+      brothers: ["Wasim Khan", "Imran Khan", "Aamir Khan", "Asif Khan"],
       additionalInfo: "",
       issuedBy: "Cordially Invited by Shamsheer Khan & Family",
     },
@@ -183,9 +184,9 @@ export const weddingData: WeddingData = {
     sbtFamilyCompliments: "With Best Compliments: Khan Family",
   },
   shareDetails: {
-    title: "Wedding Invitation — Shoeb & Ayesha Siddiqua",
+    title: "Wedding Invitation — Shoeb & Aiyesha",
     messageText:
-      "Wedding Invitation — Shoeb  & Ayesha Siddiqua\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Valima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
+      "Wedding Invitation — Shoeb  & Aiyesha\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Walima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
   },
   qrCode: {
     imageSrc: "/images/wedding-qr.png",
@@ -200,9 +201,9 @@ export const galleryItems: GalleryItem[] = [
     id: "wedding-artwork",
     title: "Wedding Floral Artwork",
     caption:
-      "Commemorative illustrated wedding artwork of Shoeb  & Ayesha Siddiqua with pink floral wreath and royal crest.",
+      "Commemorative illustrated wedding artwork of Shoeb  & Aiyesha with pink floral wreath and royal crest.",
     src: "/images/wedding-qr.png",
-    alt: "Shoeb weds Ayesha Siddiqua illustrated wedding artwork",
+    alt: "Shoeb weds Aiyesha illustrated wedding artwork",
     tag: "Artwork",
   },
   {

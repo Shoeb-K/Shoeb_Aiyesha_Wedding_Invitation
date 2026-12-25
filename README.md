@@ -1,10 +1,10 @@
-# Wedding Invitation — Shoeb Khan & Ayesha Siddiqua
+# Wedding Invitation — Shoeb Khan & Aiyesha Siddiqua
 
 A premium, cinematic digital wedding invitation featuring elegant Islamic design, royal architectural elements, golden animations, and a memorable interactive opening experience.
 
 ## Overview
 
-This project is a personalized digital wedding invitation for **Shoeb Khan and Ayesha Siddiqua**. It combines traditional Muslim wedding aesthetics with modern web animations to create an elegant, immersive experience for guests.
+This project is a personalized digital wedding invitation for **Shoeb Khan and Aiyesha Siddiqua**. It combines traditional Muslim wedding aesthetics with modern web animations to create an elegant, immersive experience for guests.
 
 The invitation includes two celebrations: **Mehfil-e-Nikah** and **Dawat-e-Walima**, with event details, family introductions, venue directions, and interactive features.
 
@@ -53,7 +53,7 @@ The invitation includes two celebrations: **Mehfil-e-Nikah** and **Dawat-e-Walim
 | Detail           | Information     |
 | ---------------- | --------------- |
 | Groom            | Shoeb Khan      |
-| Bride            | Ayesha Siddiqua |
+| Bride            | Aiyesha Siddiqua |
 | Groom's Father   | Shamsheer Khan  |
 | Wedding Monogram | S & A           |
 
@@ -160,4 +160,4 @@ git push -u origin main
 
 ## License
 
-This is a personalized digital wedding invitation project for Shoeb Khan & Ayesha Siddiqua. Update the license according to the intended use and distribution of the project.
+This is a personalized digital wedding invitation project for Shoeb Khan & Aiyesha Siddiqua. Update the license according to the intended use and distribution of the project.
