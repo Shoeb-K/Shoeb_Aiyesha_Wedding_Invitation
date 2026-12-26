@@ -35,9 +35,9 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
           </div>
         </div>
 
-        {/* Traditional Bismillah in Arabic Calligraphy */}
+        {/* Traditional Bismillah in Urdu Nastaliq Calligraphy */}
         <p
-          className="font-arabic text-[#243A2D] text-2xl sm:text-3xl leading-relaxed tracking-wider mb-2"
+          className="font-urdu text-[#243A2D] text-xl sm:text-2xl leading-[2.2] mb-2"
           dir="rtl"
         >
           {weddingData.bismillahArabic}

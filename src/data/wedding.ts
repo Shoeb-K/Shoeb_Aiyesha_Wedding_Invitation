@@ -61,6 +61,19 @@ export interface WeddingData {
     body: string;
     eventInvite: string;
   };
+  urduInvitation: {
+    bismillahUrdu: string;
+    heading: string;
+    invitationBy: string;
+    body: string;
+    groomLabel: string;
+    groomName: string;
+    connector: string;
+    brideLabel: string;
+    brideName: string;
+    eventInvite: string;
+    closing: string;
+  };
   events: WeddingEvent[];
   families: {
     bride: FamilySide;
@@ -112,6 +125,20 @@ export const weddingData: WeddingData = {
     eventInvite:
       "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Walima.",
   },
+  urduInvitation: {
+    bismillahUrdu: "اللہ کے نام سے شروع جو نہایت مہربان، نہایت رحم والا ہے",
+    heading: "دعوت نامہ شادی",
+    invitationBy: "جناب شمشیر خان و اہلِ خانہ",
+    body: "نہایت مسرت اور احترام کے ساتھ آپ کو اپنے پیارے بیٹے، شعیب کی عائشہ کے ساتھ شادیِ خانہ آبادی کے پرمسرت موقع پر شرکت اور دعاؤں کی پُرخلوص دعوت دیتے ہیں۔",
+    groomLabel: "دولہا",
+    groomName: "شعیب",
+    connector: "ہمراہ",
+    brideLabel: "دلہن",
+    brideName: "عائشہ",
+    eventInvite:
+      "اللہ تعالیٰ کے فضل و کرم اور ہمارے خاندانوں کی دعاؤں کے ساتھ، آپ کو محفلِ نکاح اور دعوتِ ولیمہ میں شرکت کی مودبانہ درخواست کی جاتی ہے۔",
+    closing: "ان شاء اللہ",
+  },
 
   events: [
     {
@@ -121,7 +148,7 @@ export const weddingData: WeddingData = {
       date: "Saturday, 30 January 2027",
       dateISO: "2027-01-30",
       islamicDate: "22nd Sha'ban 1448 Hijri (Inshallah  )",
-      time: "7:00 PM",
+      time: "7:00 PM onwards",
       venue: "THE GOLDEN MARRIAGE GROUND",
       address:
         "behind Buddha Statue, opp. Shiv Temple, Nala Sopara, Samel Pada, Nalasopara West, Vasai-Virar, Mumbai, Maharashtra 401203",
@@ -139,7 +166,7 @@ export const weddingData: WeddingData = {
       date: "Sunday, 31 January 2027",
       dateISO: "2027-01-31",
       islamicDate: "23rd Sha'ban 1448 Hijri",
-      time: "7:00 PM",
+      time: "7:00 PM onwards",
       venue: "Jivdani Shaadi Ground",
       address: "D-Mart, opposite SBS Global School, Ekvira Darshan, Virar East",
       city: "Vasai-Virar",
@@ -157,7 +184,7 @@ export const weddingData: WeddingData = {
       candidateName: "Aiyesha",
       qualifications: "",
       relationshipTitle: "",
-      fatherInfo: "Haji Shamshul haque Choudhary",
+      fatherInfo: "Haji Shamsul haque Choudhary",
       additionalInfo: "",
     },
     groom: {
@@ -186,7 +213,7 @@ export const weddingData: WeddingData = {
   shareDetails: {
     title: "Wedding Invitation — Shoeb & Aiyesha",
     messageText:
-      "Wedding Invitation — Shoeb  & Aiyesha\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Walima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
+      "Wedding Invitation — Shoeb  & Aiyesha\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM onwards, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Walima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
   },
   qrCode: {
     imageSrc: "/images/wedding-qr.png",

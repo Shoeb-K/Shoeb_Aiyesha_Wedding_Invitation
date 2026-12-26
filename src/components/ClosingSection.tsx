@@ -42,7 +42,7 @@ export function ClosingSection({ onReplayIntro }: ClosingSectionProps) {
         {/* Sacred Sunnah Dua */}
         <div className="my-4 px-4 py-3 rounded-2xl bg-[#243A2D]/80 border border-[#B58B35]/40 max-w-xl mx-auto">
           <p
-            className="font-arabic text-[#E5C365] text-2xl sm:text-3xl leading-relaxed tracking-wide"
+            className="font-urdu text-[#E5C365] text-xl sm:text-2xl leading-[2.3]"
             dir="rtl"
           >
             {closing.duaArabic}

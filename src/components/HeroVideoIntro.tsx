@@ -198,8 +198,8 @@ export function HeroVideoIntro({
 
           {/* Central Royal Medallion & Call to Action */}
           <div className="flex flex-col items-center text-center max-w-sm sm:max-w-md mx-auto my-auto animate-fade-in">
-            {/* Bismillah in Arabic Calligraphy */}
-            <p className="font-arabic text-[#E5C365] text-lg sm:text-2xl leading-relaxed mb-1" dir="rtl">
+            {/* Bismillah in Urdu Nastaliq Calligraphy */}
+            <p className="font-urdu text-[#E5C365] text-base sm:text-xl leading-[2.2] mb-1" dir="rtl">
               {weddingData.bismillahArabic}
             </p>
 

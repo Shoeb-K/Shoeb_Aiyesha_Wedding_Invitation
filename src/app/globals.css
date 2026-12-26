@@ -23,7 +23,8 @@
   --font-serif: var(--font-serif), "Cormorant Garamond", Georgia, serif;
   --font-display: var(--font-display), "Playfair Display", Georgia, serif;
   --font-script: var(--font-script), "Great Vibes", cursive;
-  --font-arabic: var(--font-arabic), "Amiri", serif;
+  --font-arabic: var(--font-urdu), "Noto Nastaliq Urdu", serif;
+  --font-urdu: var(--font-urdu), "Noto Nastaliq Urdu", serif;
   --font-sans: var(--font-sans), "Plus Jakarta Sans", sans-serif;
 }
 

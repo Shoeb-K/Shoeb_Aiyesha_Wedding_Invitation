@@ -3,7 +3,7 @@ import {
   Cormorant_Garamond,
   Playfair_Display,
   Great_Vibes,
-  Amiri,
+  Noto_Nastaliq_Urdu,
   Plus_Jakarta_Sans,
 } from "next/font/google";
 import "./globals.css";
@@ -29,10 +29,10 @@ const greatVibes = Great_Vibes({
   display: "swap",
 });
 
-const amiri = Amiri({
+const notoNastaliqUrdu = Noto_Nastaliq_Urdu({
   subsets: ["arabic"],
-  weight: ["400", "700"],
-  variable: "--font-arabic",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-urdu",
   display: "swap",
 });
 
@@ -108,7 +108,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${playfair.variable} ${greatVibes.variable} ${amiri.variable} ${jakarta.variable} scroll-smooth`}
+      className={`${cormorant.variable} ${playfair.variable} ${greatVibes.variable} ${notoNastaliqUrdu.variable} ${jakarta.variable} scroll-smooth`}
     >
       <body className="min-h-screen bg-[#F8F3E8] text-[#302E27] font-sans antialiased selection:bg-[#B58B35]/20 selection:text-[#243A2D] overflow-x-hidden">
         {children}

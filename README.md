@@ -31,7 +31,7 @@ The invitation includes two celebrations: **Mehfil-e-Nikah** and **Dawat-e-Walim
 
 - **Date:** Saturday, 30 January 2027
 - **Islamic Date:** 22nd Sha'ban 1448 Hijri (Inshallah)
-- **Time:** 7:00 PM
+- **Time:** 7:00 PM onwards
 - **Venue:** THE GOLDEN MARRIAGE GROUND
 - **Location:** Virar, Maharashtra, India
 
@@ -41,7 +41,7 @@ The invitation includes two celebrations: **Mehfil-e-Nikah** and **Dawat-e-Walim
 
 - **Date:** Sunday, 31 January 2027
 - **Islamic Date:** 23rd Sha'ban 1448 Hijri
-- **Time:** 7:00 PM
+- **Time:** 7:00 PM onwards
 - **Venue:** Jivdani Shaadi Ground
 - **Address:** D-Mart, opposite SBS Global School, Ekvira Darshan, Virar East
 - **City:** Vasai-Virar, Maharashtra 401305, India
