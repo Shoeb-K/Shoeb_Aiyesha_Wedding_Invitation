@@ -74,6 +74,31 @@ export interface WeddingData {
     eventInvite: string;
     closing: string;
   };
+  urduFamilies: {
+    eyebrow: string;
+    heading: string;
+    subtitle: string;
+    groom: {
+      title: string;
+      roleLabel: string;
+      name: string;
+      sonOfLabel: string;
+      fatherName: string;
+      unclesLabel: string;
+      uncles: string[];
+      brothersLabel: string;
+      brothers: string[];
+      issuedBy: string;
+    };
+    bride: {
+      title: string;
+      roleLabel: string;
+      name: string;
+      daughterOfLabel: string;
+      fatherName: string;
+      footer: string;
+    };
+  };
   events: WeddingEvent[];
   families: {
     bride: FamilySide;
@@ -138,6 +163,32 @@ export const weddingData: WeddingData = {
     eventInvite:
       "اللہ تعالیٰ کے فضل و کرم اور ہمارے خاندانوں کی دعاؤں کے ساتھ، آپ کو محفلِ نکاح اور دعوتِ ولیمہ میں شرکت کی مودبانہ درخواست کی جاتی ہے۔",
     closing: "ان شاء اللہ",
+  },
+  urduFamilies: {
+    eyebrow: "معزز خاندان",
+    heading: "ہمارے معزز خاندان",
+    subtitle:
+      "بزرگوں کے ادب و احترام اور اللہ تعالیٰ کے شکر کے ساتھ، ہمارے خاندان اس بابرکت رشتے کی خوشیوں میں شریک ہیں۔",
+    groom: {
+      title: "دولہا کا خاندان",
+      roleLabel: "دولہا",
+      name: "شعیب",
+      sonOfLabel: "فرزندِ",
+      fatherName: "شمشیر خان",
+      unclesLabel: "محترم چچا اور تایا جان",
+      uncles: ["خورشید قاسمی", "تبریز خان", "توحید خان"],
+      brothersLabel: "دولہا کے برادران",
+      brothers: ["وسیم خان", "عمران خان", "عامر خان", "آصف خان"],
+      issuedBy: "منجانب: شمشیر خان و اہلِ خانہ",
+    },
+    bride: {
+      title: "دلہن کا خاندان",
+      roleLabel: "دلہن",
+      name: "عائشہ صدیقہ",
+      daughterOfLabel: "دخترِ",
+      fatherName: "حاجی شمس الحق چوہدری",
+      footer: "اس بابرکت رشتے کے لیے نیک تمناؤں اور دعاؤں کے ساتھ",
+    },
   },
 
   events: [

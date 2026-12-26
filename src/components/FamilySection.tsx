@@ -5,6 +5,7 @@ import { Users, Award } from "lucide-react";
 
 export function FamilySection() {
   const { bride, groom } = weddingData.families;
+  const urdu = weddingData.urduFamilies;
 
   return (
     <section
@@ -12,7 +13,123 @@ export function FamilySection() {
       className="py-20 sm:py-28 px-4 sm:px-6 bg-[#FCF9F2] relative"
     >
       <div className="max-w-5xl mx-auto">
-        {/* Section Heading */}
+        {/* Urdu (Nastaliq) Respected Families — Displayed First */}
+        <div dir="rtl" lang="ur" className="mb-16 sm:mb-20">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <span className="font-urdu text-[#B58B35] text-sm sm:text-base font-semibold leading-[2]">
+              {urdu.eyebrow}
+            </span>
+            <h2 className="font-urdu text-3xl sm:text-4xl text-[#243A2D] font-bold mt-2 mb-3 leading-[2.2]">
+              {urdu.heading}
+            </h2>
+            <p className="font-urdu text-sm sm:text-base text-[#5E5A4F] leading-[2.3]">
+              {urdu.subtitle}
+            </p>
+            <OrnamentalDivider variant="gold" symbol="diamond" className="mt-4" />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+            {/* Groom's Family Card (Urdu) */}
+            <div className="relative rounded-3xl bg-white border-2 border-[#B58B35]/30 p-8 sm:p-10 shadow-lg flex flex-col justify-between hover:shadow-xl transition-all duration-300 text-right">
+              <div>
+                <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#B58B35]/20">
+                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#9DA78B]/20 text-[#243A2D] font-urdu text-xs sm:text-sm font-semibold leading-[2]">
+                    <Users className="w-3.5 h-3.5 text-[#B58B35] shrink-0" />
+                    <span>{urdu.groom.title}</span>
+                  </div>
+                </div>
+
+                <div className="mb-6">
+                  <span className="text-xs sm:text-sm text-[#9DA78B] font-urdu block leading-[2]">
+                    {urdu.groom.roleLabel}
+                  </span>
+                  <h3 className="font-urdu text-2xl sm:text-3xl font-bold text-[#243A2D] leading-[2.2]">
+                    {urdu.groom.name}
+                  </h3>
+                </div>
+
+                <div className="space-y-4 font-urdu text-sm sm:text-base text-[#302E27]">
+                  <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
+                    <span className="text-xs sm:text-sm text-[#9DA78B] block font-semibold leading-[2]">
+                      {urdu.groom.sonOfLabel}
+                    </span>
+                    <p className="font-urdu text-base sm:text-lg font-semibold text-[#243A2D] leading-[2.2]">
+                      {urdu.groom.fatherName}
+                    </p>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
+                    <span className="text-xs sm:text-sm text-[#9DA78B] block font-semibold leading-[2]">
+                      {urdu.groom.unclesLabel}
+                    </span>
+                    <div className="font-urdu text-base sm:text-lg font-semibold text-[#243A2D] mt-1 leading-[2.2]">
+                      {urdu.groom.uncles.map((name, index) => (
+                        <p key={index}>{name}</p>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
+                    <span className="text-xs sm:text-sm text-[#9DA78B] block font-semibold leading-[2]">
+                      {urdu.groom.brothersLabel}
+                    </span>
+                    <div className="font-urdu text-base sm:text-lg font-semibold text-[#243A2D] mt-1 leading-[2.2]">
+                      {urdu.groom.brothers.map((name, index) => (
+                        <p key={index}>{name}</p>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 pt-4 border-t border-[#B58B35]/20 text-center">
+                <p className="font-urdu text-xs sm:text-sm text-[#82611E] font-medium leading-[2.2]">
+                  {urdu.groom.issuedBy}
+                </p>
+              </div>
+            </div>
+
+            {/* Bride's Family Card (Urdu) */}
+            <div className="relative rounded-3xl bg-white border-2 border-[#B58B35]/30 p-8 sm:p-10 shadow-lg flex flex-col justify-between hover:shadow-xl transition-all duration-300 text-right">
+              <div>
+                <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#B58B35]/20">
+                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#9DA78B]/20 text-[#243A2D] font-urdu text-xs sm:text-sm font-semibold leading-[2]">
+                    <Users className="w-3.5 h-3.5 text-[#B58B35] shrink-0" />
+                    <span>{urdu.bride.title}</span>
+                  </div>
+                </div>
+
+                <div className="mb-6">
+                  <span className="text-xs sm:text-sm text-[#9DA78B] font-urdu block leading-[2]">
+                    {urdu.bride.roleLabel}
+                  </span>
+                  <h3 className="font-urdu text-2xl sm:text-3xl font-bold text-[#243A2D] leading-[2.2]">
+                    {urdu.bride.name}
+                  </h3>
+                </div>
+
+                <div className="space-y-4 font-urdu text-sm sm:text-base text-[#302E27]">
+                  <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
+                    <span className="text-xs sm:text-sm text-[#9DA78B] block font-semibold leading-[2]">
+                      {urdu.bride.daughterOfLabel}
+                    </span>
+                    <p className="font-urdu text-base sm:text-lg font-semibold text-[#243A2D] leading-[2.2]">
+                      {urdu.bride.fatherName}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 pt-4 border-t border-[#B58B35]/20 text-center">
+                <p className="font-urdu text-xs sm:text-sm text-[#82611E] font-medium leading-[2.2]">
+                  {urdu.bride.footer}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Section Heading (English) */}
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="font-serif uppercase tracking-[0.2em] text-[#B58B35] text-xs sm:text-sm font-semibold">
             Honoured Lineage
