@@ -232,7 +232,7 @@ export const weddingData: WeddingData = {
     bride: {
       side: "bride",
       title: "Bride's Family",
-      candidateName: "Aiyesha",
+      candidateName: "Aiyesha Siddiqua",
       qualifications: "",
       relationshipTitle: "",
       fatherInfo: "Haji Shamsul haque Choudhary",
