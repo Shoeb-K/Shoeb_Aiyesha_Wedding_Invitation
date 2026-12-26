@@ -186,7 +186,7 @@ export const weddingData: WeddingData = {
       roleLabel: "دلہن",
       name: "عائشہ صدیقہ",
       daughterOfLabel: "دخترِ",
-      fatherName: "حاجی شمس الحق چوہدری",
+      fatherName: "حاجی شمس الحق چودھری",
       footer: "اس بابرکت رشتے کے لیے نیک تمناؤں اور دعاؤں کے ساتھ",
     },
   },
