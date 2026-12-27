@@ -129,12 +129,12 @@ export const weddingData: WeddingData = {
   bismillahEnglish:
     "In the name of Allah, the Most Beneficent, the Most Merciful",
   bride: {
-    fullName: "Aiyesha",
+    fullName: "Aiyesha Siddiqua",
     qualifications: "",
     shortName: "Aiyesha",
   },
   groom: {
-    fullName: "Shoeb",
+    fullName: "Shoeb Khan",
     qualifications: "",
     shortName: "Shoeb",
   },
@@ -146,7 +146,7 @@ export const weddingData: WeddingData = {
   mainInvitationMessage: {
     heading: "Wedding Invitation",
     invitationBy: "Mr. Shamsheer Khan & Family",
-    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb with Aiyesha.",
+    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb Khan with Aiyesha Siddiqua.",
     eventInvite:
       "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Walima.",
   },
@@ -154,12 +154,12 @@ export const weddingData: WeddingData = {
     bismillahUrdu: "اللہ کے نام سے شروع جو نہایت مہربان، نہایت رحم والا ہے",
     heading: "دعوت نامہ شادی",
     invitationBy: "جناب شمشیر خان و اہلِ خانہ",
-    body: "نہایت مسرت اور احترام کے ساتھ آپ کو اپنے پیارے بیٹے، شعیب کی عائشہ کے ساتھ شادیِ خانہ آبادی کے پرمسرت موقع پر شرکت اور دعاؤں کی پُرخلوص دعوت دیتے ہیں۔",
+    body: "نہایت مسرت اور احترام کے ساتھ آپ کو اپنے پیارے بیٹے، شعیب خان کی عائشہ صدیقہ کے ساتھ شادیِ خانہ آبادی کے پرمسرت موقع پر شرکت اور دعاؤں کی پُرخلوص دعوت دیتے ہیں۔",
     groomLabel: "دولہا",
-    groomName: "شعیب",
+    groomName: "شعیب خان",
     connector: "ہمراہ",
     brideLabel: "دلہن",
-    brideName: "عائشہ",
+    brideName: "عائشہ صدیقہ",
     eventInvite:
       "اللہ تعالیٰ کے فضل و کرم اور ہمارے خاندانوں کی دعاؤں کے ساتھ، آپ کو محفلِ نکاح اور دعوتِ ولیمہ میں شرکت کی مودبانہ درخواست کی جاتی ہے۔",
     closing: "ان شاء اللہ",
@@ -172,7 +172,7 @@ export const weddingData: WeddingData = {
     groom: {
       title: "دولہا کا خاندان",
       roleLabel: "دولہا",
-      name: "شعیب",
+      name: "شعیب خان",
       sonOfLabel: "فرزندِ",
       fatherName: "شمشیر خان",
       unclesLabel: "محترم چچا اور تایا جان",
@@ -241,7 +241,7 @@ export const weddingData: WeddingData = {
     groom: {
       side: "groom",
       title: "Groom's Family",
-      candidateName: "Shoeb",
+      candidateName: "Shoeb Khan",
       qualifications: "",
       relationshipTitle: "Son of Shamsheer Khan",
       fatherInfo: ["Khurshid Qasmi", "Tabraiz Khan", "Tauheed Khan"],
